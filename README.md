@@ -1,1 +1,2 @@
-# ITE106-main
+# ITE106
+Object oriented programing using JAVA
